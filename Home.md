@@ -1,0 +1,6 @@
+- parse LTL (phi) -> stefan
+- negate (phi)  -> stefan
+- (phi) to automaton -> daniel
+- cross product of automaton and model -> TBD
+- loop checking -> TBD
+- additional features -> TBD
